@@ -15,7 +15,7 @@
 ```
 subscription-manager register --username={{ rhn_username }} --password={{ rhn_password }}
 subscription-manager attach
-subscription-manager repos --enable ansible-2.10-for-rhel-8-x86_64-rpms
+subscription-manager repos --enable ansible-2.9-for-rhel-8-x86_64-rpms
 subscription-manager refresh
 
 yum -v clean expire-cache metadata
