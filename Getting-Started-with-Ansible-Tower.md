@@ -8,7 +8,7 @@
 >   * https://www.virtualbox.org/wiki/Downloads
 
 3. Download a RHEL install DVD and provision a server configured with only base packages. NO GUI!
->.  * RHEL8.3 (latest): https://access.redhat.com/downloads/content/479/ver=/rhel---8/8.3/x86_64/product-software
+>   * RHEL8.3 (latest): https://access.redhat.com/downloads/content/479/ver=/rhel---8/8.3/x86_64/product-software
 
 3. SSH and login to your new RHEL system. Register RHEL, attach a valid subscription, refresh the YUM cache, and then install Ansible and Git:
 
