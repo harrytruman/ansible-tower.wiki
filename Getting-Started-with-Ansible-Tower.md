@@ -13,7 +13,7 @@
 3. SSH and login to your new RHEL system. Register RHEL, attach a valid subscription, refresh the YUM cache, and then install Ansible and Git:
 
 ```
-subscription-manager register --username={{ rhn_username }} --password={{ rhn_password }}
+subscription-manager register --username={{ rhn_username }} --password={{ rhn_password }} --name="rhel8"
 subscription-manager attach
 subscription-manager repos --enable ansible-2.9-for-rhel-8-x86_64-rpms
 subscription-manager refresh
