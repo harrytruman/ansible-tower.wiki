@@ -39,8 +39,6 @@ cd ansible-tower
 ansible-playbook tower-setup.yml
 ```
 
-OR
-
 When the role finishes running Tower will be configured with:
 * And Organization, Team, and Users
 * A Project, Inventory, and Credential
