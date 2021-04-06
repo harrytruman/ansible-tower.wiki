@@ -24,11 +24,21 @@ yum repolist
 yum install git ansible -y
 ```
 
-4. With Ansible installed, you're ready to automate everything! I use my repo to finish prepping RHEL 7/8 OS.
+4. Download the Tower offline bundled installer, edit the inventory file, and run:
+
+```
+https://releases.ansible.com/ansible-tower/setup-bundle/ansible-tower-setup-bundle-latest.tar.gz
+cd ansible-tower-setup...
+vi inventory
+./setup.sh
+```
+
+OR
+
+With Ansible installed, you're ready to automate everything! I use my repo to finish prepping RHEL 7/8 OS.
 >   * https://github.com/harrytruman/ansible-tower
 
-It will then download, install, and configure Tower with:
-5. Download Tower repo and run the playbook:
+Download the repo, edit your inventory file, and run the playbook:
 ```
 git clone git@github.com:harrytruman/ansible-tower.git
 cd ansible-tower
@@ -36,10 +46,6 @@ ansible-playbook tower-setup.yml
 ```
 
 OR
-
-Download the Tower offline bundled installer:
-
->   * https://releases.ansible.com/ansible-tower/setup-bundle/ansible-tower-setup-bundle-latest.tar.gz
 
 When the role finishes running Tower will be configured with:
 * And Organization, Team, and Users
