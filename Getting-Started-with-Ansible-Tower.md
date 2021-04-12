@@ -1,8 +1,8 @@
 # Installing From Scratch
 
-Tower Download Links:
--  Tower Downloads: https://releases.ansible.com/ansible-tower/setup-bundle/
--  Latest: https://releases.ansible.com/ansible-tower/setup-bundle/ansible-tower-setup-bundle-latest.tar.gz
+Tower Links:
+-  [Tower Downloads](https://releases.ansible.com/ansible-tower/setup-bundle/)
+-  [Latest Version](https://releases.ansible.com/ansible-tower/setup-bundle/ansible-tower-setup-bundle-latest.tar.gz)
 
 ## Getting Started
 
