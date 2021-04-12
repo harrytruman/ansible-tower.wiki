@@ -6,11 +6,9 @@ Tower Download Links:
 
 ## Getting Started
 
-1. Choose your flavor of virtualization. I use VirtualBox:
-- https://www.virtualbox.org/wiki/Downloads`
+Choose your flavor of virtualization. I use [VirtualBox](https://www.virtualbox.org/wiki/Downloads):
 
-2. Download a RHEL install DVD, and provision a VirtualBox RHEL8 VM configured with only base packages. NO GUI!
-- RHEL8.4 (latest): https://access.redhat.com/downloads/content/479/ver=/rhel---8/8.4/x86_64/product-software
+2. Download a RHEL install DVD, and provision a VirtualBox RHEL8 VM configured with only base packages -- [RHEL8.4 (latest)](https://access.redhat.com/downloads/content/479/ver=/rhel---8/8.4/x86_64/product-software)
 
 3. SSH into your new server(s). Register RHEL, attach a valid subscription, refresh the YUM cache, and then install Ansible and Git:
 
