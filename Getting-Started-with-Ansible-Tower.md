@@ -45,3 +45,10 @@ When the role finishes running Tower will be configured with:
 * A job to automatically perform fact collection
 
 --------------
+
+Or if you're *really* starting from scratch...
+
+* Choose your flavor of virtualization. I use VirtualBox:
+> https://www.virtualbox.org/wiki/Downloads
+* Download a RHEL install DVD, and provision a VirtualBox RHEL8 VM configured with only base packages. NO GUI!
+> RHEL8.4 (latest): https://access.redhat.com/downloads/content/479/ver=/rhel---8/8.4/x86_64/product-software
