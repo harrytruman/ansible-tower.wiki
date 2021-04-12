@@ -6,7 +6,7 @@ Tower Download Links:
 
 ## Getting Started
 
-Choose your flavor of virtualization. I use [VirtualBox](https://www.virtualbox.org/wiki/Downloads):
+1. Choose your flavor of virtualization. I use [VirtualBox](https://www.virtualbox.org/wiki/Downloads):
 
 2. Download a RHEL install DVD, and provision a VirtualBox RHEL8 VM configured with only base packages -- [RHEL8.4 (latest)](https://access.redhat.com/downloads/content/479/ver=/rhel---8/8.4/x86_64/product-software)
 
